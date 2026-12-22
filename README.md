@@ -19,7 +19,18 @@ Enphase Envoy D7 is a Home Assistant integration that reads solar production, ho
 4. Go to **Settings** > **Devices & services** > **Add integration** and select **Enphase Envoy (DEV)**.
 5. Enter the IP address of the Envoy, your Enlighten username and password, and the Envoy serial number. Select **Use Enlighten**.
 
-Your Envoy appears under **Settings** > **Devices & services**. This integration uses the same domain as the built-in Enphase Envoy integration and replaces it while installed.
+Your Envoy appears under **Settings** > **Devices & services**. This integration uses its own domain, `enphase_envoy_custom`, and does not replace the built-in Enphase Envoy integration.
+
+### Upgrade from 0.2.0 or earlier
+
+Earlier versions used the domain `enphase_envoy`, which replaced the built-in integration. Home Assistant cannot move the existing entry to the new domain, so add it again:
+
+1. Before you update, delete the **Enphase Envoy (DEV)** entry under **Settings** > **Devices & services**. Note your settings first.
+2. Update this integration in HACS.
+3. Delete the folder `custom_components/enphase_envoy` from your Home Assistant configuration folder if it still exists. While it exists, it keeps replacing the built-in integration.
+4. Restart Home Assistant and add **Enphase Envoy (DEV)** again.
+
+Check that the entity IDs are the same as before. Recorded history and energy dashboard settings follow the entity ID.
 
 <details>
 <summary>Known limitations</summary>

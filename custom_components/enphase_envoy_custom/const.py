@@ -1,4 +1,4 @@
-"""The enphase_envoy component."""
+"""The enphase_envoy_custom component."""
 
 from homeassistant.components.binary_sensor import (
     BinarySensorDeviceClass,
@@ -20,7 +20,7 @@ from homeassistant.const import (
     PERCENTAGE
 )
 
-DOMAIN = "enphase_envoy"
+DOMAIN = "enphase_envoy_custom"
 
 PLATFORMS = [Platform.SENSOR, Platform.BINARY_SENSOR]
 
