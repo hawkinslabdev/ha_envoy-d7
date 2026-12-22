@@ -1,9 +1,9 @@
 <h1 align="center">Enphase Envoy D7 for Home Assistant</h1>
 
 <p align="center">
-  <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=hawkinslabdev&repository=homeassistant-envoy_d7&category=integration"><img src="https://img.shields.io/badge/Home_Assistant-Add_HACS_repository-41BDF5?logo=homeassistant&logoColor=white" alt="Add HACS repository"></a>
-  <a href="https://github.com/hawkinslabdev/homeassistant-envoy_d7/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/hawkinslabdev/homeassistant-envoy_d7/tests.yml?branch=main&label=tests" alt="Tests"></a>
-  <a href="https://github.com/hawkinslabdev/homeassistant-envoy_d7/releases"><img src="https://img.shields.io/github/v/release/hawkinslabdev/homeassistant-envoy_d7" alt="Release"></a>
+  <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=hawkinslabdev&repository=ha_envoy-d7&category=integration"><img src="https://img.shields.io/badge/Home_Assistant-Add_HACS_repository-41BDF5?logo=homeassistant&logoColor=white" alt="Add HACS repository"></a>
+  <a href="https://github.com/hawkinslabdev/ha_envoy-d7/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/hawkinslabdev/ha_envoy-d7/tests.yml?branch=main&label=tests" alt="Tests"></a>
+  <a href="https://github.com/hawkinslabdev/ha_envoy-d7/releases"><img src="https://img.shields.io/github/v/release/hawkinslabdev/ha_envoy-d7" alt="Release"></a>
   <img src="https://img.shields.io/badge/Envoy_firmware-7.x-blue.svg" alt="Envoy firmware 7.x">
 </p>
 
@@ -11,7 +11,7 @@ Enphase Envoy D7 is a Home Assistant integration that reads solar production, ho
 
 ## Installation
 
-[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=hawkinslabdev&repository=homeassistant-envoy_d7&category=integration)
+[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=hawkinslabdev&repository=ha_envoy-d7&category=integration)
 
 1. Install [HACS](https://hacs.xyz/) if you do not have it yet.
 2. Select the button above and download **Enphase Envoy (DEV)**.
